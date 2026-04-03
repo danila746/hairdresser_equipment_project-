@@ -1,0 +1,1 @@
+# hairdresser_equipment_project-
